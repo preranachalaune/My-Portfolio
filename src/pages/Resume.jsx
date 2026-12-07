@@ -53,7 +53,7 @@ function Resume() {
               <div className="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl overflow-hidden border-2 border-indigo-500/60 shadow-xl shadow-indigo-950/40">
 
                 <img
-                  src="/avatar.jpeg"
+                  src="/Astheticpp.jpeg"
                   alt="Prerana Chalaune"
                   className="w-full h-full object-cover"
                 />

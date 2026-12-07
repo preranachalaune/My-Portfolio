@@ -53,7 +53,7 @@ function Home() {
               hover:border-indigo-400 hover:text-indigo-400
               hover:scale-105 transition duration-300 font-medium"
             >
-              Contact Me
+            Hire Me
             </Link>
 
           </div>
@@ -103,7 +103,7 @@ function Home() {
               shadow-2xl"
             >
               <img
-                src="/avatar.jpeg"
+                src="/Astheticpp.jpeg"
                 alt="Prerana Chalaune"
                 className="w-full h-full object-cover
                 hover:scale-105 transition duration-500"
